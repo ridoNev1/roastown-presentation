@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roastown Coffee - Immersive Business Plan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Montserrat:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Montserrat", sans-serif;
+        background-color: #f8f5f2; /* Warm off-white */
+        color: #212121; /* Deep charcoal */
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Lora", serif;
+      }
+      .bg-charcoal {
+        background-color: #212121;
+      }
+      .text-gold {
+        color: #d4af37;
+      }
+      .bg-coffee {
+        background-color: #4e342e;
+      }
+      .parallax {
+        background-attachment: fixed;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+      }
+
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .spinner {
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        border-left-color: #d4af37;
+        animation: spin 1s ease infinite;
+      }
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body class="antialiased">
+    <!-- Header -->
+    <header
+      class="bg-white/80 backdrop-blur-md fixed top-0 left-0 right-0 z-50 shadow-sm"
+    >
+      <nav
+        class="container mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <a href="#home" class="text-2xl font-bold text-coffee">Roastown</a>
+        <div class="hidden lg:flex space-x-2">
+          <a
+            href="#model"
+            class="text-stone-700 hover:text-coffee px-3 py-2 rounded-md text-sm font-medium"
+            >Model</a
+          >
+          <a
+            href="#strategi"
+            class="text-stone-700 hover:text-coffee px-3 py-2 rounded-md text-sm font-medium"
+            >Strategi</a
+          >
+          <a
+            href="#risiko"
+            class="text-stone-700 hover:text-coffee px-3 py-2 rounded-md text-sm font-medium"
+            >Risiko</a
+          >
+          <a
+            href="#bmc"
+            class="text-stone-700 hover:text-coffee px-3 py-2 rounded-md text-sm font-medium"
+            >BMC</a
+          >
+          <a
+            href="#keuangan"
+            class="text-stone-700 hover:text-coffee px-3 py-2 rounded-md text-sm font-medium"
+            >Keuangan</a
+          >
+          <a
+            href="#inovasi"
+            class="text-stone-700 hover:text-coffee px-3 py-2 rounded-md text-sm font-medium"
+            >Inovasi</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section
+        id="home"
+        class="relative h-screen flex items-center justify-center text-white parallax"
+        style="
+          background-image: url('https://placehold.co/1920x1080/212121/FFFFFF?text=Roastown');
+        "
+      >
+        <div class="absolute inset-0 bg-black/60 z-10"></div>
+        <div class="relative z-20 text-center px-4">
+          <h1 class="text-5xl md:text-8xl font-bold reveal">Roastown Coffee</h1>
+          <p
+            class="text-xl md:text-2xl mt-4 text-gold italic reveal"
+            style="transition-delay: 200ms"
+          >
+            Your Daily Coffee Journey
+          </p>
+        </div>
+      </section>
+
+      <!-- Model Bisnis Section -->
+      <section id="model" class="py-20 md:py-28">
+        <div class="container mx-auto px-6">
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="reveal">
+              <h2 class="text-4xl md:text-5xl font-bold text-coffee mb-6">
+                Model Bisnis Berbasis Brand
+              </h2>
+              <p class="text-lg text-stone-700 mb-8">
+                Kami tidak hanya menjual kopi, kami membangun sebuah brand.
+                Fokus utama Roastown adalah pada
+                <strong>Brand, Distribusi, dan Storytelling</strong> untuk
+                menciptakan koneksi yang kuat dengan pasar B2B dan B2C.
+              </p>
+              <div class="space-y-4">
+                <div class="bg-white p-6 rounded-lg border-l-4 border-gold">
+                  <h3 class="font-bold text-xl mb-2">Produk Unggulan</h3>
+                  <p>
+                    Arabika specialty menjadi andalan, dengan Robusta dan
+                    Liberika sebagai diferensiasi rasa.
+                  </p>
+                </div>
+                <div class="bg-white p-6 rounded-lg border-l-4 border-gold">
+                  <h3 class="font-bold text-xl mb-2">Diferensiasi Kunci</h3>
+                  <p>
+                    Cerita yang kuat, rasa specialty yang konsisten, dan kemasan
+                    premium.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="reveal">
+              <img
+                src="https://placehold.co/800x1000/F8F5F2/4E342E?text=Packaging"
+                alt="Kemasan Kopi Roastown"
+                class="rounded-lg shadow-2xl w-full h-auto object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parallax Divider -->
+      <section
+        class="h-80 parallax"
+        style="
+          background-image: url('https://placehold.co/1920x800/4E342E/FFFFFF?text=Biji+Kopi');
+        "
+      ></section>
+
+      <!-- Strategi Penjualan Section -->
+      <section id="strategi" class="py-20 md:py-28 bg-white">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-coffee reveal">
+              Strategi Penjualan Multi-Pilar
+            </h2>
+            <p class="text-lg text-stone-700 mt-4 max-w-3xl mx-auto reveal">
+              Menjangkau beragam segmen pasar untuk cashflow stabil dan margin
+              keuntungan yang tinggi.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- B2B -->
+            <div class="text-center p-6 border rounded-lg reveal">
+              <h3 class="text-2xl font-bold mb-3">B2B</h3>
+              <p>
+                Pouch 1kg untuk Horeca demi cashflow stabil. Target:
+                <strong>100 pouch/bulan</strong>.
+              </p>
+            </div>
+            <!-- B2C -->
+            <div
+              class="text-center p-6 border rounded-lg reveal"
+              style="transition-delay: 150ms"
+            >
+              <h3 class="text-2xl font-bold mb-3">B2C Retail</h3>
+              <p>
+                Pouch 250gr di marketplace untuk margin tinggi (40-50%). Target:
+                <strong>200-300 pouch/bulan</strong>.
+              </p>
+            </div>
+            <!-- Mini Ekspor -->
+            <div
+              class="text-center p-6 border rounded-lg reveal"
+              style="transition-delay: 300ms"
+            >
+              <h3 class="text-2xl font-bold mb-3">Mini Ekspor</h3>
+              <p>
+                Skala kecil (5-20kg) untuk
+                <strong>validasi pasar internasional</strong>.
+              </p>
+            </div>
+            <!-- Ekspor Skala Besar -->
+            <div
+              class="text-center p-6 border rounded-lg reveal"
+              style="transition-delay: 450ms"
+            >
+              <h3 class="text-2xl font-bold mb-3">Ekspor Skala Besar</h3>
+              <p>
+                <strong>Bukan prioritas awal</strong>, menunggu kesiapan
+                legalitas dan jaringan.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Workflow Section -->
+      <section id="workflow" class="py-20 md:py-28 bg-charcoal text-white">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold reveal">
+              Workflow Ramping & Efisien
+            </h2>
+            <p class="text-lg text-stone-300 mt-4 max-w-3xl mx-auto reveal">
+              Dengan kolaborasi roastery, kami memangkas kerumitan produksi.
+            </p>
+          </div>
+          <div
+            class="relative grid grid-cols-1 md:grid-cols-4 gap-8 text-center reveal"
+          >
+            <div
+              class="absolute top-1/2 left-0 w-full h-0.5 bg-gold/30 hidden md:block"
+            ></div>
+            <div class="relative z-10">
+              <div
+                class="bg-gold text-coffee w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-xl"
+              >
+                1
+              </div>
+              <h3 class="font-bold">Sourcing</h3>
+              <p class="text-sm text-stone-400">
+                Biji kopi terbaik dari petani/supplier.
+              </p>
+            </div>
+            <div class="relative z-10">
+              <div
+                class="bg-gold text-coffee w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-xl"
+              >
+                2
+              </div>
+              <h3 class="font-bold">Roasting Partner</h3>
+              <p class="text-sm text-stone-400">
+                Proses roasting & QC oleh ahli.
+              </p>
+            </div>
+            <div class="relative z-10">
+              <div
+                class="bg-gold text-coffee w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-xl"
+              >
+                3
+              </div>
+              <h3 class="font-bold">Packaging</h3>
+              <p class="text-sm text-stone-400">
+                Kemasan premium berlabel Roastown.
+              </p>
+            </div>
+            <div class="relative z-10">
+              <div
+                class="bg-gold text-coffee w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 font-bold text-xl"
+              >
+                4
+              </div>
+              <h3 class="font-bold">Distribusi</h3>
+              <p class="text-sm text-stone-400">
+                Menuju pasar B2B, B2C, & Ekspor.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Risk Assessment Section -->
+      <section id="risiko" class="py-20 md:py-28">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-coffee reveal">
+              Analisis & Mitigasi Risiko
+            </h2>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div
+              class="bg-white p-6 rounded-lg shadow-lg border-t-4 border-red-500 reveal"
+            >
+              <h3 class="font-bold text-xl mb-2">Cashflow Ketat (Skor 16)</h3>
+              <p class="text-stone-600">
+                <strong>Mitigasi:</strong> Fokus pada B2B dan sistem pre-order
+                untuk menjaga perputaran kas.
+              </p>
+            </div>
+            <div
+              class="bg-white p-6 rounded-lg shadow-lg border-t-4 border-orange-500 reveal"
+              style="transition-delay: 150ms"
+            >
+              <h3 class="font-bold text-xl mb-2">Gagal Ekspor (Skor 15)</h3>
+              <p class="text-stone-600">
+                <strong>Mitigasi:</strong> Menggunakan jasa trading house pihak
+                ketiga untuk menavigasi regulasi.
+              </p>
+            </div>
+            <div
+              class="bg-white p-6 rounded-lg shadow-lg border-t-4 border-orange-500 reveal"
+              style="transition-delay: 300ms"
+            >
+              <h3 class="font-bold text-xl mb-2">
+                Kualitas Inkonsisten (Skor 12)
+              </h3>
+              <p class="text-stone-600">
+                <strong>Mitigasi:</strong> Merekrut tim QC internal dan
+                melakukan cupping rutin bersama roastery.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Business Model Canvas Section -->
+      <section id="bmc" class="py-20 md:py-28 bg-white">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-coffee reveal">
+              Business Model Canvas
+            </h2>
+            <p class="text-lg text-stone-700 mt-4 max-w-3xl mx-auto reveal">
+              Peta jalan strategis yang merangkum keseluruhan model bisnis
+              Roastown.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-lg mb-2">Key Partners</h3>
+              <p class="text-sm text-stone-600">
+                Petani kopi, roastery lokal, ekspedisi, marketplace,
+                eksportir/trading house.
+              </p>
+            </div>
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-lg mb-2">Key Activities</h3>
+              <p class="text-sm text-stone-600">
+                Roasting (via partner), packaging, distribusi B2B/B2C, pemasaran
+                online, kontrol kualitas.
+              </p>
+            </div>
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-lg mb-2">Value Proposition</h3>
+              <p class="text-sm text-stone-600">
+                Kopi asli Indonesia kualitas specialty, harga terjangkau, dan
+                model bisnis yang fleksibel.
+              </p>
+            </div>
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-lg mb-2">Customer Relationships</h3>
+              <p class="text-sm text-stone-600">
+                Membangun komunitas melalui konten edukasi (IG, TikTok),
+                pelayanan B2B personal, dan CS online.
+              </p>
+            </div>
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-lg mb-2">Customer Segments</h3>
+              <p class="text-sm text-stone-600">
+                Coffee shop, reseller online, penikmat kopi rumahan, hingga
+                buyer internasional skala kecil-menengah.
+              </p>
+            </div>
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-lg mb-2">Key Resources</h3>
+              <p class="text-sm text-stone-600">
+                Supply kopi berkualitas, packaging premium, brand identity yang
+                kuat, dan tim quality control.
+              </p>
+            </div>
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-lg mb-2">Channels</h3>
+              <p class="text-sm text-stone-600">
+                Online (Marketplace, IG), offline (kafe, reseller), ekspor via
+                ekspedisi, dan direct B2B Horeca.
+              </p>
+            </div>
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-lg mb-2">Cost Structure</h3>
+              <p class="text-sm text-stone-600">
+                Biaya roasting, packaging, sewa gudang, marketing online,
+                logistik, serta perizinan & sertifikasi.
+              </p>
+            </div>
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-lg mb-2">Revenue Streams</h3>
+              <p class="text-sm text-stone-600">
+                Penjualan pouch B2B/B2C, ekspor kecil. Proyek selanjutnya: bulk
+                kontainer dan kopi sachet.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Financials Section -->
+      <section id="keuangan" class="py-20 md:py-28">
+        <div class="container mx-auto px-6">
+          <div class="text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-coffee reveal">
+              Proyeksi Keuangan Konservatif
+            </h2>
+          </div>
+          <div class="grid lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 bg-white p-8 rounded-lg shadow-lg reveal">
+              <h3 class="text-2xl font-bold mb-6">Simulasi HPP & Laba</h3>
+              <div class="space-y-4">
+                <p>
+                  <strong>Pouch 1kg (B2B):</strong> HPP Rp 252.400 &rarr; Jual
+                  Rp 320.000 (Laba Kotor Rp 67.600)
+                </p>
+                <p>
+                  <strong>Pouch 250gr (B2C):</strong> HPP Rp 70.850 &rarr; Jual
+                  Rp 125.000 (Laba Kotor Rp 54.150)
+                </p>
+              </div>
+              <hr class="my-6" />
+              <h4 class="font-bold text-lg mb-2">Skenario Penjualan Baru:</h4>
+              <p>
+                53 pouch B2B + 158 pouch B2C menghasilkan
+                <strong>Laba Bersih ~Rp 2.1 Juta/bulan</strong>.
+              </p>
+            </div>
+            <div
+              class="bg-coffee text-white p-8 rounded-lg flex flex-col justify-center text-center shadow-lg reveal"
+            >
+              <h3 class="text-2xl font-bold mb-4">Return on Investment</h3>
+              <p class="text-7xl font-bold text-gold">~24</p>
+              <p class="text-2xl">Bulan</p>
+              <p class="text-sm mt-4 opacity-80">
+                Dengan modal awal Rp 50 Juta.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI Innovation Section -->
+      <section id="inovasi" class="py-20 md:py-28 bg-charcoal text-white">
+        <div class="container mx-auto px-6">
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="reveal">
+              <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                Inovasi Konten Cerdas
+              </h2>
+              <p class="text-lg text-stone-300 mb-8">
+                Memperkuat pilar <strong>storytelling</strong> dengan AI Gemini
+                untuk menciptakan deskripsi produk yang memikat secara instan.
+              </p>
+              <div class="bg-stone-800 p-8 rounded-lg">
+                <label
+                  for="coffeeName"
+                  class="block text-left font-semibold mb-2"
+                  >Coba AI Storyteller kami:</label
+                >
+                <input
+                  type="text"
+                  id="coffeeName"
+                  class="w-full px-4 py-2 border bg-stone-700 border-stone-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-gold text-white"
+                  placeholder="Contoh: Arabika Gayo"
+                />
+                <button
+                  id="generateStoryBtn"
+                  class="mt-4 w-full bg-gold text-coffee font-bold py-3 px-6 rounded-lg hover:bg-opacity-90 transition-colors duration-300 flex items-center justify-center space-x-2 disabled:bg-opacity-80"
+                >
+                  <span id="btn-text">Buat Cerita</span>
+                  <div id="loading-spinner" class="spinner hidden"></div>
+                </button>
+                <div
+                  id="storyResult"
+                  class="mt-6 text-left bg-charcoal p-4 rounded-lg border border-stone-700"
+                  style="display: none; min-height: 100px"
+                ></div>
+              </div>
+            </div>
+            <div class="reveal hidden md:block">
+              <img
+                src="https://placehold.co/800x800/212121/D4AF37?text=AI"
+                alt="Inovasi AI"
+                class="rounded-lg w-full h-auto object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final Takeaway Section -->
+      <section id="final-takeaway" class="py-20 md:py-28 bg-white">
+        <div class="container mx-auto px-6 text-center">
+          <h2 class="text-4xl md:text-5xl font-bold text-coffee reveal mb-12">
+            Final Takeaway: Kunci Sukses Roastown
+          </h2>
+          <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8 text-left">
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-xl mb-3">
+                Fokus pada Model Lean Business
+              </h3>
+              <p>
+                Utamakan brand, distribusi, dan storytelling untuk membangun
+                kepercayaan pelanggan dari awal.
+              </p>
+            </div>
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-xl mb-3">Kemitraan adalah Kunci</h3>
+              <p>
+                Sourcing & roasting dari partner meminimalkan modal awal dan
+                menjaga kualitas tetap terjaga.
+              </p>
+            </div>
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-xl mb-3">Strategi Pasar Ganda</h3>
+              <p>
+                Gunakan B2B untuk cashflow stabil, dan B2C untuk branding serta
+                margin keuntungan yang lebih tinggi.
+              </p>
+            </div>
+            <div class="bg-stone-50 p-6 rounded-lg reveal">
+              <h3 class="font-bold text-xl mb-3">Validasi Sebelum Ekspansi</h3>
+              <p>
+                Manfaatkan mini ekspor sebagai langkah validasi pasar luar
+                negeri sebelum berinvestasi lebih besar.
+              </p>
+            </div>
+            <div
+              class="md:col-span-2 bg-coffee text-white p-6 rounded-lg reveal"
+            >
+              <h3 class="font-bold text-xl mb-3">
+                Hindari Investasi Besar di Awal
+              </h3>
+              <p>
+                Tunda investasi pada aset seperti lahan atau mesin roasting.
+                Fokus pada pertumbuhan pasar terlebih dahulu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-charcoal text-white py-12">
+      <div class="container mx-auto px-6 text-center">
+        <h3 class="text-3xl font-bold mb-2">Roastown Coffee</h3>
+        <p class="text-stone-300">Terima kasih.</p>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+
+        document.querySelectorAll(".reveal").forEach((el) => {
+          observer.observe(el);
+        });
+
+        const generateStoryBtn = document.getElementById("generateStoryBtn");
+        const coffeeNameInput = document.getElementById("coffeeName");
+        const storyResultDiv = document.getElementById("storyResult");
+        const btnText = document.getElementById("btn-text");
+        const loadingSpinner = document.getElementById("loading-spinner");
+        const apiKey = "";
+
+        async function generateStory() {
+          const coffeeName = coffeeNameInput.value.trim();
+          if (!coffeeName) {
+            storyResultDiv.style.display = "block";
+            storyResultDiv.innerHTML =
+              '<p class="text-red-400">Silakan masukkan nama kopi.</p>';
+            return;
+          }
+
+          btnText.textContent = "Memproses...";
+          loadingSpinner.classList.remove("hidden");
+          generateStoryBtn.disabled = true;
+          storyResultDiv.style.display = "none";
+
+          const prompt = `Buatkan deskripsi produk yang puitis dan menarik (3-4 kalimat) untuk kopi "${coffeeName}". Fokus pada pengalaman rasa, aroma, dan asal-usulnya. Gaya bahasa harus premium dan menggugah selera, cocok untuk brand 'Roastown Coffee'. Tulis dalam Bahasa Indonesia.`;
+          const payload = {
+            contents: [{ role: "user", parts: [{ text: prompt }] }],
+          };
+          const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+          try {
+            const response = await fetchWithBackoff(apiUrl, {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify(payload),
+            });
+            if (!response.ok)
+              throw new Error(`HTTP error! status: ${response.status}`);
+            const result = await response.json();
+            if (result.candidates?.[0]?.content?.parts?.[0]) {
+              const text = result.candidates[0].content.parts[0].text;
+              storyResultDiv.innerHTML = `<p>${text.replace(
+                /\n/g,
+                "<br>"
+              )}</p>`;
+            } else {
+              storyResultDiv.innerHTML =
+                '<p class="text-red-400">Maaf, terjadi kesalahan. Respons tidak valid.</p>';
+            }
+          } catch (error) {
+            console.error("Error:", error);
+            storyResultDiv.innerHTML = `<p class="text-red-400">Gagal terhubung ke layanan AI.</p>`;
+          } finally {
+            btnText.textContent = "Buat Cerita";
+            loadingSpinner.classList.add("hidden");
+            generateStoryBtn.disabled = false;
+            storyResultDiv.style.display = "block";
+          }
+        }
+
+        async function fetchWithBackoff(
+          url,
+          options,
+          retries = 3,
+          delay = 1000
+        ) {
+          for (let i = 0; i < retries; i++) {
+            try {
+              const response = await fetch(url, options);
+              if (response.status !== 429) return response;
+            } catch (error) {
+              if (i === retries - 1) throw error;
+            }
+            await new Promise((resolve) =>
+              setTimeout(resolve, delay * Math.pow(2, i))
+            );
+          }
+          throw new Error("Max retries reached");
+        }
+
+        generateStoryBtn.addEventListener("click", generateStory);
+      });
+    </script>
+  </body>
+</html>
